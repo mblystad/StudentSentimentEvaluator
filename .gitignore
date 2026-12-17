@@ -7,3 +7,8 @@ __pycache__/
 .DS_Store
 .idea/
 venv/
+
+# Generated local reports and Python cache
+sentiment-output/
+__pycache__/
+.pytest_cache/
